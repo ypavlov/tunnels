@@ -27,3 +27,4 @@ npm run dev
 - **Полный оригинальный стрим (15.12.2026):** [Запись на YouTube](https://youtu.be/89bhqEnBrFQ)
 - **Автор идеи — xkoster (xk):** [YouTube](https://www.youtube.com/@xkoster) · [Twitch](https://www.twitch.tv/xkoster) · [itch.io](https://xk.itch.io/)
 - **Текущий коммерческий проект автора:** [Dicewood в Steam](https://store.steampowered.com/app/3393850/Dicewood)
+- **Статья про создание игры** [Как я за пару часов сделал браузерную игру по ролику на YouTube](https://ravlik.com/ru/2026/12/25/tunnels-from-youtube)
